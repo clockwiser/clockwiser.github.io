@@ -3,18 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FlowIn Radio</title>
+<title>Kultailotähti – Android apps</title>
+<meta name="description" content="Kultailotähti is an independent Android developer, maker of FlowIn Radio: live radio and podcasts.">
+<meta property="og:title" content="Kultailotähti – Android apps">
+<meta property="og:description" content="Independent Android developer, maker of FlowIn Radio.">
+<meta property="og:image" content="https://clockwiser.github.io/flowin-radio.png">
+<meta property="og:url" content="https://clockwiser.github.io/">
+<link rel="icon" type="image/png" href="flowin-radio.png">
 <style>
-  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 16px; line-height: 1.5; color: #222; background: #fff; }
-  a { color: #1a73e8; }
+:root { color-scheme: light dark; --bg: #fff; --ink: #0d2734; --link: #0b6670; --line: #cfdcde; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0a1c26; --ink: #e2f1f2; --link: #5fded3; --line: #24414d; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+header, main, footer { padding: 24px max(20px, calc(50vw - 520px)); }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
+header strong { font-size: 20px; }
+nav { display: flex; gap: 24px; }
+a { color: var(--link); }
+nav a { padding: 4px 0; }
+a:focus-visible { outline: 3px solid #14b8ad; outline-offset: 3px; }
+.app { background: #0b525b; color: #fff; padding: clamp(40px, 7vw, 88px) max(20px, calc(50vw - 520px)); display: grid; grid-template-columns: 1fr minmax(0, 400px); gap: 32px 64px; align-items: center; }
+.app img { display: block; width: 100%; height: auto; aspect-ratio: 5/4; object-fit: cover; object-position: bottom; border-radius: 0 0 32px 32px; }
+h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.05; margin: 0 0 16px; }
+.app p { font-size: 19px; max-width: 34em; margin: 0 0 28px; }
+.button { display: inline-block; background: #bffffb; color: #0d2734; font-weight: 600; text-decoration: none; padding: 12px 24px; border-radius: 28px; }
+.button:hover { background: #fff; }
+main section { padding: 24px 0; }
+h2 { font-size: 26px; line-height: 1.2; margin: 0 0 12px; }
+dl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 48px; margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0; }
+section p { max-width: 38em; margin: 0; }
+footer { border-top: 1px solid var(--line); font-size: 15px; }
+@media (max-width: 640px) {
+  .app { grid-template-columns: 1fr; }
+  .app img { width: 200px; grid-row: 1; }
+  dl { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<h1>FlowIn Radio: Live &amp; Podcasts</h1>
-<p>Free live radio and podcasts for Android, with powerful search, offline downloads and background playback.</p>
-<ul>
-  <li><a href="https://play.google.com/store/apps/details?id=com.gowith.flowradio">Get it on Google Play</a></li>
-  <li><a href="https://clockwiser.github.io/app-privacy-policy/">Privacy policy</a></li>
-</ul>
+<header>
+  <strong>Kultailotähti</strong>
+  <nav>
+    <a href="https://play.google.com/store/apps/developer?id=Kultailot%C3%A4hti">Google Play</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="app">
+  <div>
+    <h1>FlowIn Radio</h1>
+    <p>Live radio and podcasts for Android, with search that finds what you want and downloads for listening offline. Free, supported by ads.</p>
+    <a class="button" href="https://play.google.com/store/apps/details?id=com.gowith.flowradio">Get it on Google Play</a>
+  </div>
+  <img src="flowin-radio.png" width="512" height="512" alt="FlowIn Radio app icon: a pale ribbon wave over teal sound bars">
+</div>
+<main>
+  <section>
+    <h2>What it does</h2>
+    <dl>
+      <div><dt>Live radio</dt><dd>Search stations from around the world and save your favorites.</dd></div>
+      <div><dt>Podcasts</dt><dd>Subscribe to shows and pick up episodes where you left off.</dd></div>
+      <div><dt>Offline listening</dt><dd>Download episodes and arrange them in playlists.</dd></div>
+      <div><dt>Background playback</dt><dd>Control it from the lock screen, and set a sleep timer at night.</dd></div>
+    </dl>
+  </section>
+  <section>
+    <h2>Privacy</h2>
+    <p>No account or sign-in is needed. Ads are served by Google AdMob. Read the <a href="https://clockwiser.github.io/app-privacy-policy/privacy-policy.html">FlowIn Radio privacy policy</a>.</p>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I’m an independent Android developer. For questions, bug reports or suggestions, write to <a href="mailto:kinkeisei@live.jp">kinkeisei@live.jp</a>.</p>
+  </section>
+</main>
+<footer>© 2026 Kultailotähti</footer>
 </body>
 </html>
